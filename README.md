@@ -1,5 +1,5 @@
 # Deteksi-Uang-Rupiah-YOLOv8
-Proyek UAS Pembelajaran Mesin Lanjut (ECS60233) – Teknik Komputer, Universitas Andalas
+
 
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/imamsyakri9218-sys/Deteksi-Uang-Rupiah-YOLOv8/blob/main/PML_Kel_Suneo.ipynb)
